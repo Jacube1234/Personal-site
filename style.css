@@ -1,0 +1,155 @@
+/* Smooth scrolling when clicking #links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Page background, text color, monospace font, and width */
+body {
+  margin: 40px auto;
+  padding: 0 20px;
+  background-color: #161925;
+  color: #f4f4f6;
+  font-family: monospace;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.header-box {
+  display: flex;
+  justify-content: space-between; /* Pushes text left and image right */
+  align-items: center;            /* Vertically centers them */
+}
+
+header,nav {
+  max-width: 1384px; /* 1400px minus 16px padding */
+  margin-left: auto;
+  margin-right: auto;
+  border: 2px solid #ef9c00;
+}
+
+header {
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.25rem;
+}
+
+.tagline {
+  color: #ef9c00;
+  margin-top: 6px;
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+
+nav {
+  padding: 12px 24px;
+  margin-bottom: 24px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 24px;
+}
+
+/* Link color and hover underline */
+a {
+  color: #ffd166;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.main-row {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1000px) 200px;
+  gap: 20px;
+  justify-content: center;
+  align-items: start;
+}
+
+.side-panel {
+  border: 2px solid #415a77;
+  border-radius: 12px;
+  padding: 16px;
+  min-height: 500px;
+}
+
+#about {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.profile-pic-text {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  /* This allows the text to take up available space while keeping the image at its natural size */
+  /* same as flex: 1; */
+}
+
+.profile-pic img {
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Main section boxes */
+.card {
+  border: 2px solid #415a77;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+/* Side-by-side project cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.item {
+  border: 1px solid #ef9c00;
+  padding: 16px;
+}
+
+.item h3 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+/* Links section icons */
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-links img {
+  width: 50px;
+  height: 50px;
+  display: block;
+}
+/* Footer text */
+footer {
+  text-align: center;
+  color: #a0aab2;
+  padding: 20px;
+}
